@@ -1,0 +1,8 @@
+{
+  "keyword": "invoice",
+  "allowed_tags": [
+    "books",
+    "ops"
+  ],
+  "caption": "The invoice total has to match the lines. #books #ops"
+}
